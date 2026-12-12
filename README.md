@@ -1,56 +1,13 @@
-<!-- Header -->
+<img src="assets/hero.png" width="100%" alt="SHEEN, software engineer. I build my own things.">
+<img src="assets/slogan.png" width="100%" alt="Mind your code, not other people.">
+<img src="assets/work.png" width="100%" alt="Selected work: Qube, TAZ OS, Photon">
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=#bg93f9"  />
-</div>
+<p align="center">
+  <a href="https://github.com/jast-sheen/qube"><b>Qube ↗</b></a>
+</p>
 
-<!-- About Me -->
+<img src="assets/about.png" width="100%" alt="About me">
 
-<h1 align="center">👋 Hᴇʏ! I'ᴍ SHEEN 👋</h1> 
+## Let’s talk
 
-<br/>
-
- 📚 **Just a student writing what he learns**
-
-
-<!-- Tech Stack & My Creations -->
-
-  <!-- Tech Stack & My Creations -->
-  <h2 align="center">🛠️ What I Build & Use 🛠️</h2>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
-        <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
-        <img alt="GIF description" src="./Skills_Animation_White.gif" width="100%">
-      </picture>
-    </td>
-    <td width="50%" valign="middle">
-      <br/>
-      <strong>Coming soon</strong>
-    </td>
-  </tr>
-</table>
-
-  <br/>
-
-<!-- Stats -->
-
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2> 
-
-<br/>
-
-<div align="center">
-  <h3><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-  <img src="https://streak-stats.demolab.com?user=jast-sheen&theme=dracula&hide_border=true&short_numbers=true&date_format=j%20M%5B%20Y%5D&card_width=500&card_height=200&ring=BD93F9&sideLabels=BD93F9&sideNums=BD93F9" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- Footer -->
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=#bg93f9"  />
-</div>
+[GitHub](https://github.com/jast-sheen)
