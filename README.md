@@ -6,7 +6,6 @@
   <a href="https://github.com/jast-sheen/qube"><b>Qube ↗</b></a>
 </p>
 
-<img src="assets/about.png" width="100%" alt="About me">
 
 ## Let’s talk
 
